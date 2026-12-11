@@ -24,16 +24,13 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=20&duration=1&pause=999999&color=192338&center=true&vCenter=true&width=250&lines=%F0%9D%90%9B%F0%9D%90%A5%F0%9D%90%AE%F0%9D%90%9E%F0%9D%90%A1%F0%9D%90%A8%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%9C+%E2%98%84%EF%B8%8F" />
 </p>
-
 </div>
-
 <p align="center">
   <img src="https://i.pinimg.com/736x/ed/1e/e7/ed1ee712da2fcba5623429c8f68a0ca7.jpg" width="1200" height="630" />
 </p>
 
-
 <div align="center">
-  <a href="https://open.spotify.com/intl-tr/track/4fQVQKIiidREPI0MhFEuDn?si=c84eea38ec2342ff">
+  <a href="https://open.spotify.com/intl-tr/track/2LGdO5MtFdyphi2EihANZG?si=34e6b5d59b134313">
     <img
       src="https://i.pinimg.com/736x/41/78/81/41788113e6a5aca42e1c75ef61af7b5a.jpg"
       width="200"
