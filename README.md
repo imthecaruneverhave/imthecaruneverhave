@@ -60,6 +60,6 @@
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=imthecaruneverhave&color=1A1A1A&style=flat-square&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=imthecaruneverhave&color=243960&style=flat-square&label=PROFILE+VIEWS" />
 </p>
 
