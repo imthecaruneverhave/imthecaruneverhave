@@ -53,6 +53,9 @@
 </p>
 
 
+<img width="109" height="42" alt="hello-kitty" src="https://github.com/user-attachments/assets/25b40d27-a54f-43e7-a3db-aa8d965c1b47" />
+
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=imthecaruneverhave&color=1A1A1A&style=flat-square&label=PROFILE+VIEWS" />
