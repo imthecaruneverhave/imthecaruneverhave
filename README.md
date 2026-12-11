@@ -8,7 +8,7 @@
 
 <div style="color:#1A1A1A;">
 
-<p align="center"><sub>[//]</sub>　**ᴇꜱᴛᴘ**　<sub>19 y.o.</sub>　<sub>𝒯𝓊𝓇𝓀𝒾𝓈𝒽</sub>　ᶻ 𝗓 𐰁
+<p align="center"><sub>[//]</sub>　ᴇꜱᴛᴘ　<sub>19 y.o.</sub>　<sub>𝒯𝓊𝓇𝓀𝒾𝓈𝒽</sub>　ᶻ 𝗓 𐰁
 <p align="center">──── ୨୧ ────
 <br><br>
 
@@ -19,7 +19,7 @@
 <p align="center"> ˗ˏˋ ★ ˎˊ˗
 <br><br>
 
-<p align="center">⋆｡˚⋆❀ - 𝑐+ℎ 𝑓𝑜𝑟 𝑒𝑣𝑒𝑟𝑦1  !  - ✩‧₊˚🎐
+<p align="center">⋆｡˚⋆❀ - 𝑐+ℎ 𝑓𝑜𝑟 𝑒𝑣𝑒𝑟𝑦1    - ✩‧₊˚🎐
 
 </div>
 
