@@ -11,6 +11,8 @@
 <p align="center"><sub> 𝄞//</sub>　ᴇꜱᴛᴘ　<sub>19 y.o.</sub>　<sub>𝒯𝓊𝓇𝓀𝒾𝓈𝒽</sub>　ᶻ 𝗓 𐰁
 <p align="center">──── ୨୧ ────
 <br><br>
+<div align="center">
+  <img width="109" height="42" alt="hello-kitty" src="https://github.com/user-attachments/assets/25b40d27-a54f-43e7-a3db-aa8d965c1b47" />
 
 <p align="center">༄.° .「 <u>ᴛʜᴇ ɴᴀᴍᴇ ɪꜱ ᴘᴏʀꜱᴄʜᴇ</u> 」
   
@@ -53,7 +55,7 @@
 </p>
 
 
-<img width="109" height="42" alt="hello-kitty" src="https://github.com/user-attachments/assets/25b40d27-a54f-43e7-a3db-aa8d965c1b47" />
+
 
 
 
