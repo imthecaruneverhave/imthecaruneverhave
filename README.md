@@ -21,10 +21,12 @@
 
 <p align="center">⋆｡˚⋆❀ - 𝑐+ℎ 𝑓𝑜𝑟 𝑒𝑣𝑒𝑟𝑦1    - ✩‧₊˚🎐
 
+<p align="center">𝐛𝐥𝐮𝐞𝐡𝐨𝐥𝐢𝐜
+
 </div>
 
 <p align="center">
-  <img src="https://i.pinimg.com/736x/0c/f3/a6/0cf3a6811b064537ca387577c00dbd9e.jpg" width="1200" height="630" />
+  <img src="https://i.pinimg.com/736x/ed/1e/e7/ed1ee712da2fcba5623429c8f68a0ca7.jpg" width="1200" height="630" />
 </p>
 
 
