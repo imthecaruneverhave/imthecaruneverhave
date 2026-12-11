@@ -56,7 +56,7 @@
 
 
 <p align="center">
-
+<img width="498" height="16" alt="piano-graphics" src="https://github.com/user-attachments/assets/86e06bb3-1f41-4226-8006-f30286b99df8" />
 
 
 <p align="center">
