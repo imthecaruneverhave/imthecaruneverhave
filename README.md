@@ -21,7 +21,9 @@
 
 <p align="center">⋆｡˚⋆❀ - 𝑐+ℎ 𝑓𝑜𝑟 𝑒𝑣𝑒𝑟𝑦1    - ✩‧₊˚🎐
 
-<p align="center"> 𝐛𝐥𝐮𝐞𝐡𝐨𝐥𝐢𝐜 ☄️
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=20&duration=1&pause=999999&color=192338&center=true&vCenter=true&width=250&lines=%F0%9D%90%9B%F0%9D%90%A5%F0%9D%90%AE%F0%9D%90%9E%F0%9D%90%A1%F0%9D%90%A8%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%9C+%E2%98%84%EF%B8%8F" />
+</p>
 
 </div>
 
@@ -30,6 +32,20 @@
 </p>
 
 
+<div align="center">
+  <a href="https://open.spotify.com/intl-tr/track/4fQVQKIiidREPI0MhFEuDn?si=c84eea38ec2342ff">
+    <img
+      src="https://i.pinimg.com/736x/41/78/81/41788113e6a5aca42e1c75ef61af7b5a.jpg"
+      width="200"
+      height="200"
+      style="object-fit: cover; border-radius: 8px;"
+      alt="Spotify Album Cover"
+    />
+  </a>
+</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=20&duration=1&pause=999999&color=192338&center=true&vCenter=true&width=200&lines=%F0%9D%99%98%F0%9D%99%A1%F0%9D%99%9E%F0%9D%99%98%F0%9D%99%A0+%F0%9D%99%A2%F0%9D%99%9A" />
+</p>
 
 
 <p align="center">
