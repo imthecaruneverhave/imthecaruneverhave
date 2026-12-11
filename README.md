@@ -2,8 +2,7 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=YOUR_USERNAME.YOUR_USERNAME&left_color=6E7781&right_color=006994&left_text=%20Gay" alt="Happy Gay" />
 
 <p align="center">
-  <img width="200" height="20" alt="gay-gay-pride" src="https://github.com/user-attachments/assets/f08ccb75-3bfe-4a7c-b7f4-8dd72fb558e2" />
-
+ <img width="86" height="15" alt="gay-gay-pride" src="https://github.com/user-attachments/assets/cae791f8-e443-47d9-ba99-98f9b68a4b2e" />
 
 ![MasterHead](https://i.pinimg.com/1200x/21/a3/93/21a393aa66986f547a528691448eb353.jpg)
 <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Math+Sans&pause=1000&color=192338&lines=Take+it+slow%2C+Take+it+easy+on+me;And+shed+some+light%2C;Shed+some+light+on+me+please%2C;My+moon%2C;My+moon+my+man." alt="Typing SVG" /></a>
