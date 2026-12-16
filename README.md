@@ -57,11 +57,12 @@
 
 <div align="center">
 
-<a href="https://open.spotify.com/user/31saepkjyvsdjlgzr5l6d62bgs34">
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31saepkjyvsdjlgzr5l6d62bgs34&cover_image=true&theme=default&show_offline=false&background_color=192338&interchange=false&bar_color=192338&bar_color_cover=false" width="350"/>
+<a href="https://open.spotify.com/">
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=https://open.spotify.com/user/31saepkjyvsdjlgzr5l6d62bgs34&cover_image=true&theme=default&show_offline=true&background_color=192338&interchange=false&bar_color=192338&bar_color_cover=false" width="350"/>
 </a>
 
 </div>
+
 
 <p align="center">
 <img width="498" height="16" alt="piano-graphics" src="https://github.com/user-attachments/assets/86e06bb3-1f41-4226-8006-f30286b99df8" />
