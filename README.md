@@ -38,30 +38,13 @@
   <img src="https://i.pinimg.com/736x/ed/1e/e7/ed1ee712da2fcba5623429c8f68a0ca7.jpg" width="1200" height="630" />
 </p>
 
-<div align="center">
-  <a href="https://open.spotify.com/intl-tr/track/2LGdO5MtFdyphi2EihANZG?si=34e6b5d59b134313">
-    <img
-      src="https://i.pinimg.com/736x/41/78/81/41788113e6a5aca42e1c75ef61af7b5a.jpg"
-      width="200"
-      height="200"
-      style="object-fit: cover; border-radius: 8px;"
-      alt="Spotify Album Cover"
-    />
-  </a>
-</div>
-<p align="center"> ↑
+
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=20&duration=1&pause=999999&color=192338&center=true&vCenter=true&width=200&lines=%F0%9D%99%98%F0%9D%99%A1%F0%9D%99%9E%F0%9D%99%98%F0%9D%99%A0+%F0%9D%99%A2%F0%9D%99%9A" />
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31saepkjyvsdjlgzr5l6d62bgs34&cover_image=true&theme=spotify-embed&show_offline=false&background_color=192338&interchange=true&profanity=false&hide_remaster=false&mode=dark&bar_color=53b14f&bar_color_cover=true">
+  </a>
 </p>
-
-
-<div align="center">
-
-<a href="https://open.spotify.com/">
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=https://open.spotify.com/user/31saepkjyvsdjlgzr5l6d62bgs34&cover_image=true&theme=default&show_offline=true&background_color=192338&interchange=false&bar_color=192338&bar_color_cover=false" width="350"/>
-</a>
-
-</div>
 
 
 <p align="center">
